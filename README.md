@@ -53,6 +53,7 @@ PRINCIPAIS
 - genero
 - critica
 - genero_conteudo
+  
 OPCIONAIS
 - seguidores(amigos)
 - clipes
