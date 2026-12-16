@@ -45,7 +45,7 @@ semelhantes.
 | Base de dados | MySQL |
 | Outras | APIs ( ainda por decidir )|
 ## Base de dados (tabelas previstas)
-PRINCIPAIS
+## PRINCIPAIS ##
 - contas
 - perfil
 - biblioteca
@@ -54,7 +54,7 @@ PRINCIPAIS
 - critica
 - genero_conteudo
   
-OPCIONAIS
+## OPCIONAIS ##
 - seguidores(amigos)
 - clipes
 - comentarios/curtidas
