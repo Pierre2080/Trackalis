@@ -45,7 +45,18 @@ semelhantes.
 | Base de dados | MySQL |
 | Outras | APIs ( ainda por decidir )|
 ## Base de dados (tabelas previstas)
-- POR DECIDIR
+PRINCIPAIS
+- contas
+- perfil
+- biblioteca
+- conteudo
+- genero
+- critica
+- genero_conteudo
+OPCIONAIS
+- seguidores(amigos)
+- clipes
+- comentarios/curtidas
 
 ## Planeamento
 | Fase | Período | Estado |
