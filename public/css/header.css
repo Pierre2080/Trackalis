@@ -1,0 +1,74 @@
+body{
+  background-color: black;
+}
+
+
+/*  === Header === */
+.header{
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+/*  === Pesquisa === */
+.div_pesquisa{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 20px;
+}
+
+.barra_pesquisa{
+  width: 60%;
+  height: 5%;
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+  text-align: center;
+  background-color: #878686;
+}
+.barra_pesquisa:hover{
+  transition: all 0.3s ease;
+  background-color: #468644;
+}
+
+/* === Botões === */
+.div_botao{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 20px;
+}
+
+.botao_registrar{
+  background-color: #878686;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0px 10px;
+}
+
+.botao_registrar:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.05);
+  background-color: #057e01;
+}
+
+.botao_iniciar_sessao{
+  background-color: #468644;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0px 10px;
+}
+
+.botao_iniciar_sessao:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.05);
+  background-color: #004706;
+}
