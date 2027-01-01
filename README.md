@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo.png" alt="Trackalis" width="360">
+  <img src="../docs/logo.png" alt="Trackalis" width="360">
 </p>
 
 # Trackalis
@@ -72,7 +72,7 @@ O site nunca comunica diretamente com a base de dados: só o servidor o faz. O c
 
 A base de dados **TrackalisDB** tem sete tabelas. O script de criação está em [`TRACKALIS/database/trackalisDB.sql`](TRACKALIS/database/trackalisDB.sql).
 
-![Diagrama ER da TrackalisDB](docs/diagrama_er.png)
+![Diagrama ER da TrackalisDB](../docs/diagrama_er.png)
 
 | Tabela | Descrição |
 |---|---|
@@ -86,7 +86,7 @@ A base de dados **TrackalisDB** tem sete tabelas. O script de criação está em
 
 ## Protótipo de interface
 
-Os wireframes estão em [`docs/wireframes.pdf`](docs/wireframes.pdf) e incluem:
+Os wireframes estão em [`docs/wireframes.pdf`](../docs/wireframes.pdf) e incluem:
 
 - **Ecrã principal:** pesquisa, destaques por categoria (filmes, séries, animes e jogos) e listas por categoria
 - **Entrar** e **Registar**
