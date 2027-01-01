@@ -1,5 +1,5 @@
 (async()=>{
-  const db=require("./db.js")
+  const db=require(".config/db.js")
   console.log("Adicionar conta")
   const nom="miku frango"
   const email="mkfr@rodrifranguete.mk"
